@@ -1,7 +1,7 @@
 To initialize renderXF, you simple need three things:
 1. Your render width
 2. Your render height
-3. The handle to a form that will display the render
+3. The handle to a form that will display the rendered image
 
 ```c#
 //Initialize renderXF
