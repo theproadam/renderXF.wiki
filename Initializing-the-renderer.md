@@ -1,4 +1,3 @@
-## Initializing renderXF
 To initialize renderXF, you simple need three things:
 1. Your render width
 2. Your render height
