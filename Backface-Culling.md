@@ -11,7 +11,7 @@ GL.SetFaceCulling(false, boolFrontTrueBackFalse)
 ```
 
 ### Cull front or back
-To change from front face to backface culling, 
+To change from front face to backface culling or vice versa, just use the `SetFaceCulling()` function from the renderX instance:
 ```c#
 //Change Face Culling To Backfaces:
 GL.SetFaceCulling(true, false)
