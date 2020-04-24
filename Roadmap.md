@@ -3,7 +3,7 @@
 - Add `Sample(Vector3 direction)` to `GLCubemap` for cubemap reflections
 - Safety checks for `Draw()`
 - Add `StretchDIBits()` functionality
-- Test direct function pointer calling. (C++) only
+- Test direct function pointer calling. (C++ only)
 
 ## v0.3.x
 - Add interface for shaders to help with rotation into world space.
