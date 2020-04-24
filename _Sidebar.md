@@ -21,6 +21,3 @@
 * [Line Anti-Aliasing](https://github.com/theproadam/renderXF/wiki/Line-Anti-Aliasing)
 * [Wireframe Offset](https://github.com/theproadam/renderXF/wiki/Wireframe-Offset)
 * [Line 2D/3D](https://github.com/theproadam/renderXF/wiki/Line-2D-3D)
-* [Horizon Finder]()
-
-
