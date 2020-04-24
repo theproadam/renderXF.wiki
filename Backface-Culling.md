@@ -1,4 +1,4 @@
-Performance can be greatly improved by reducing the amount of pixels filled. renderXF allows both front and backface culling. Culling is determined from the winding order of the triangle.
+Performance can be greatly improved by reducing the amount of pixels filled by skipping back faces. renderXF allows both front and backface culling. Culling is determined from the winding order of the triangle.
 
 ### Enabling face culling
 To enable backface culling, just use the `SetFaceCulling()` function from the renderX instance:
