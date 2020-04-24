@@ -4,6 +4,7 @@
 - Safety checks for `Draw()`
 - Add `StretchDIBits()` functionality
 - Test direct function pointer calling. (C++ only)
+- Finish Face Anti-Aliasing
 
 ## v0.3.x
 - Add interface for shaders to help with rotation into world space.
