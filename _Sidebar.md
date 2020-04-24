@@ -3,7 +3,7 @@
 * [Roadmap](https://github.com/theproadam/renderXF/wiki/Roadmap)
 
 ### Quickstart
-* [Initializing the renderer](https://github.com/theproadam/renderXF/wiki/1.-Initializing-the-renderer)<br/>
+* [Initializing the renderer](https://github.com/theproadam/renderXF/wiki/1.-Initializing-the-renderer)
 * [Setting the transform data](https://github.com/theproadam/renderXF/wiki/2.-Setting-the-transform-data)
 * [Blitting and clearing the viewport](https://github.com/theproadam/renderXF/wiki/3.-Blitting-and-clearing-the-viewport)
 * [Initializing a vertex buffer](https://github.com/theproadam/renderXF/wiki/4.-Initializing-a-vertex-buffer)
@@ -13,3 +13,13 @@
 * [Blitting bitmaps](https://github.com/theproadam/renderXF/wiki/8.-Blitting-bitmaps)
 * [Loading a texture](https://github.com/theproadam/renderXF/wiki/9.-Loading-a-texture)
 * [Creating a framebuffer](https://github.com/theproadam/renderXF/wiki/10.-Creating-a-framebuffer)
+
+### Advanced Features
+* [Backface Culling]()
+* [Linked Wireframe]()
+* [Click Buffer]()
+* [Line Anti-Aliasing]()
+* [Wireframe Offset]()
+* [Line 2D/3D]()
+
+
