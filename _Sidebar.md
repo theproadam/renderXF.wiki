@@ -1,6 +1,6 @@
 ### Introduction
 * [Home](https://github.com/theproadam/renderXF/wiki)
-* [Roadmap](https://github.com/theproadam/renderXF/wiki)
+* [Roadmap](https://github.com/theproadam/renderXF/wiki/Roadmap)
 
 ### Quickstart
 * [Initializing the renderer](https://github.com/theproadam/renderXF/wiki/1.-Initializing-the-renderer)<br/>
