@@ -1,4 +1,4 @@
-To enable clickable objects, renderXF provides a click buffer that make its possible to retrieve you face index and a custom integer for each pixel on the screen.
+To enable clickable objects, renderXF provides a click buffer solution that make its possible to retrieve a face index and a custom integer for each pixel on the screen.
 
 ### Initializing or deinitializing the click buffer
 To initialize/deinitialize the click buffer, use the `InitializeClickBuffer()`/`DeinitializeClickBuffer()` function from the renderX instance:
