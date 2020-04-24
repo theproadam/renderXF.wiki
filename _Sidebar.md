@@ -19,7 +19,8 @@
 * [Linked Wireframe](https://github.com/theproadam/renderXF/wiki/Linked-Wireframe)
 * [Click Buffer](https://github.com/theproadam/renderXF/wiki/Click-Buffer)
 * [Line Anti-Aliasing](https://github.com/theproadam/renderXF/wiki/Line-Anti-Aliasing)
-* [Wireframe Offset]()
-* [Line 2D/3D]()
+* [Wireframe Offset](https://github.com/theproadam/renderXF/wiki/Wireframe-Offset)
+* [Line 2D/3D](https://github.com/theproadam/renderXF/wiki/Line-2D-3D)
+* [Horizon Finder]()
 
 
