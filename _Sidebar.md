@@ -1,12 +1,15 @@
-**Introduction**
-
+### Introduction
 * [Home](https://github.com/theproadam/renderXF/wiki)
- * [Roadmap](https://github.com/theproadam/renderXF/wiki)
+* [Roadmap](https://github.com/theproadam/renderXF/wiki)
 
- **Quickstart**<br/>
+### Quickstart
 * [Initializing the renderer](https://github.com/theproadam/renderXF/wiki/1.-Initializing-the-renderer)<br/>
 * [Setting the transform data](https://github.com/theproadam/renderXF/wiki/2.-Setting-the-transform-data)
 * [Blitting and clearing the viewport](https://github.com/theproadam/renderXF/wiki/3.-Blitting-and-clearing-the-viewport)
-* [Blitting and clearing the viewport](https://github.com/theproadam/renderXF/wiki/3.-Blitting-and-clearing-the-viewport)
-* [Blitting and clearing the viewport](https://github.com/theproadam/renderXF/wiki/3.-Blitting-and-clearing-the-viewport)
-Initializing a vertex buffer
+* [Initializing a vertex buffer](https://github.com/theproadam/renderXF/wiki/4.-Initializing-a-vertex-buffer)
+* [Creating a shader](https://github.com/theproadam/renderXF/wiki/5.-Creating-a-shader)
+* [Drawing an object](https://github.com/theproadam/renderXF/wiki/6.-Drawing-an-object)
+* [Screen space shaders](https://github.com/theproadam/renderXF/wiki/7.-Screen-space-shaders)
+* [Blitting bitmaps](https://github.com/theproadam/renderXF/wiki/8.-Blitting-bitmaps)
+* [Loading a texture](https://github.com/theproadam/renderXF/wiki/9.-Loading-a-texture)
+* [Creating a framebuffer](https://github.com/theproadam/renderXF/wiki/10.-Creating-a-framebuffer)
