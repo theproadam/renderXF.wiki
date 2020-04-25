@@ -5,6 +5,7 @@
 - Add `StretchDIBits()` functionality
 - Test direct function pointer calling. (C++ only)
 - Finish Face Anti-Aliasing
+- Fix weird XYZ to XY transforms. (Edge of viewport pixel skipping)
 
 ## v0.3.x
 - Add interface for shaders to help with rotation into world space.
