@@ -21,8 +21,8 @@
 * [Line Anti-Aliasing](https://github.com/theproadam/renderXF/wiki/Line-Anti-Aliasing)
 * [Wireframe Offset](https://github.com/theproadam/renderXF/wiki/Wireframe-Offset)
 * [Line 2D/3D](https://github.com/theproadam/renderXF/wiki/Line-2D-3D)
-* [Buffer Caching]()
+* [Buffer Caching](https://github.com/theproadam/renderXF/wiki/Caching-the-draw-and-depth-buffer)
 
 ### Performance Features
-* [Skybox Fill]()
+* [Skybox Fill](https://github.com/theproadam/renderXF/wiki/Using-the-DrawSkybox-function)
 * [Fast Vignette]()
