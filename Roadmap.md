@@ -14,5 +14,9 @@
 - Add Screenspace reflection demo.
 - Add FastVignette()
 
+## v0.3.3
+- Add thick line drawing.
+- Add Anti-Aliasing to all line drawing modes.
+
 ## v0.3.2
 - Redo ScanLine() function's data storage method: Partially done
