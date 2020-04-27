@@ -18,5 +18,5 @@
 - Add thick line drawing.
 - Add Anti-Aliasing to all line drawing modes.
 
-## v0.3.2
-- Redo ScanLine() function's data storage method: Partially done
+## v0.3.2 [Done]
+- Redo ScanLine() function's data storage method
