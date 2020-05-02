@@ -7,7 +7,7 @@
 
 ## v0.3.x
 - Add deferred shading into demo.
-- Add Ambient Occlusion demo.
+- Add SSAO demo.
 - Add Screenspace reflection demo.
 - Add FastVignette()
 
