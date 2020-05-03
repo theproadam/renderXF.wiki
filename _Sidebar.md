@@ -26,4 +26,4 @@
 ### Performance Features
 * [Skybox Fill](https://github.com/theproadam/renderXF/wiki/Using-the-DrawSkybox-function)
 * [Fast Vignette](https://github.com/theproadam/renderXF/wiki/Using-the-VignettePass-function)
-* [Gouraud Fill]()
+* [Gouraud Fill](https://github.com/theproadam/renderXF/wiki/Hardcoded-Gouraud-Mode)
