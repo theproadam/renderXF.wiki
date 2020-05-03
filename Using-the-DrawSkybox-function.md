@@ -1,6 +1,6 @@
 As renderXF is pixel fill rate limited. Drawing objects that consume the entire screen (such as a skybox) is very costly - in terms of performance. Because of this, renderXF has a built in skybox drawing function that uses parallelized pixel filling, no depth testing, and fixed data interpolation.
 
-### Creating a GLCubemap
+### Creating a Cubemap
 Before drawing a skybox, renderXF needs a Cubemap to draw.
 ```c#
 GLCubemap mySkybox = new GLCubemap("skybox_data");
