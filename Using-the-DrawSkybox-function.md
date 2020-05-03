@@ -5,7 +5,7 @@ Before drawing a skybox, renderXF needs a Cubemap to draw.
 ```c#
 GLCubemap mySkybox = new GLCubemap("skybox_data");
 ```
-The folder contains the skybox images needs to have the individual images named like this:
+The folder that contains the skybox images needs to have the individual images named like this:
 ```
 FRONT.jpg
 BACK.jpg
