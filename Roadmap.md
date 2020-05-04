@@ -5,6 +5,7 @@
 - Test direct function pointer calling. (C++ only)
 - Fix weird XYZ to XY transforms. (Edge of viewport pixel skipping)
 - V and F Shader bounds check
+- Alpha support?
 
 ## v0.3.x
 - Add deferred shading into demo.
