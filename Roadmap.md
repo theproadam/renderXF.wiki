@@ -1,3 +1,8 @@
+## v0.4.x
+- Rewrite entire renderX class into a static class
+- Create reliable benchmark render scene
+- Split rendering code into C++ and C# code. (For performance comparisons)
+
 ## v0.3.x
 - Add functions written in C++ : Tested 2x performance without parallelization for `Clear()`
 - Add `Sample(Vector3 direction)` to `GLCubemap` for cubemap reflections
