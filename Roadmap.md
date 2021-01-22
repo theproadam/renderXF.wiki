@@ -2,6 +2,7 @@
 - Rewrite entire renderX class into a static class
 - Create reliable benchmark render scene
 - Split rendering code into C++ and C# code. (For performance comparisons)
+- Bad Orthographic To Perspective 3D Camera Coordinates Transform Fixed
 
 ## v0.3.x
 - Add functions written in C++ : Tested 2x performance without parallelization for `Clear()`
