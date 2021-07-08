@@ -13,6 +13,7 @@
 * [Blitting bitmaps](https://github.com/theproadam/renderXF/wiki/8.-Blitting-bitmaps)
 * [Loading a texture](https://github.com/theproadam/renderXF/wiki/9.-Loading-a-texture)
 * [Creating a framebuffer](https://github.com/theproadam/renderXF/wiki/10.-Creating-a-framebuffer)
+* [Displaying a texture](https://github.com/theproadam/renderXF/wiki/Tutorial:-Drawing-a-texture)
 
 ### Advanced Features
 * [Backface Culling](https://github.com/theproadam/renderXF/wiki/Backface-Culling)
